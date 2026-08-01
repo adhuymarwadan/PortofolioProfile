@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Multi-query RAG system cover">
+  <defs>
+    <pattern id="dotsRag" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#ffb300" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="#15181d"/>
+  <rect width="640" height="400" fill="url(#dotsRag)"/>
+
+  <g transform="translate(190,130)">
+    <!-- query node -->
+    <circle cx="14" cy="70" r="12" fill="none" stroke="#ffb300" stroke-width="3"/>
+
+    <!-- fan-out to sub-queries -->
+    <path d="M26 70 C70 70 70 18 110 18" fill="none" stroke="#ffb300" stroke-width="2.5" opacity="0.9"/>
+    <path d="M26 70 C70 70 70 53 110 53" fill="none" stroke="#ffb300" stroke-width="2.5" opacity="0.7"/>
+    <path d="M26 70 C70 70 70 87 110 87" fill="none" stroke="#ffb300" stroke-width="2.5" opacity="0.5"/>
+    <path d="M26 70 C70 70 70 122 110 122" fill="none" stroke="#ffb300" stroke-width="2.5" opacity="0.35"/>
+
+    <!-- retrieved documents -->
+    <g stroke="#868e96" stroke-width="2.5" fill="none">
+      <rect x="114" y="2" width="42" height="32" rx="4"/>
+      <rect x="114" y="37" width="42" height="32" rx="4"/>
+      <rect x="114" y="71" width="42" height="32" rx="4"/>
+      <rect x="114" y="106" width="42" height="32" rx="4"/>
+    </g>
+    <g stroke="#3a3f47" stroke-width="2" stroke-linecap="round">
+      <line x1="123" y1="14" x2="147" y2="14"/><line x1="123" y1="22" x2="139" y2="22"/>
+      <line x1="123" y1="49" x2="147" y2="49"/><line x1="123" y1="57" x2="139" y2="57"/>
+      <line x1="123" y1="83" x2="147" y2="83"/><line x1="123" y1="91" x2="139" y2="91"/>
+      <line x1="123" y1="118" x2="147" y2="118"/><line x1="123" y1="126" x2="139" y2="126"/>
+    </g>
+
+    <!-- converge to grounded answer -->
+    <path d="M160 18 C200 18 200 70 236 70" fill="none" stroke="#868e96" stroke-width="2.5" opacity="0.6"/>
+    <path d="M160 53 C200 53 200 70 236 70" fill="none" stroke="#868e96" stroke-width="2.5" opacity="0.6"/>
+    <path d="M160 87 C200 87 200 70 236 70" fill="none" stroke="#868e96" stroke-width="2.5" opacity="0.6"/>
+    <path d="M160 122 C200 122 200 70 236 70" fill="none" stroke="#868e96" stroke-width="2.5" opacity="0.6"/>
+    <rect x="238" y="52" width="34" height="36" rx="5" fill="none" stroke="#ffb300" stroke-width="3"/>
+    <path d="M246 70 l5 6 l11 -13" fill="none" stroke="#ffb300" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="320" y="330" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2" fill="#868e96">RAG SYSTEM</text>
+</svg>
